@@ -1,4 +1,4 @@
-### Æfingaverkefni 5 - Ökutækjaskrá
+### Æfingaverkefni 5 - Ökutækjaskrá - [Lausn](./lausn/)
 
 Búið til lítið forrit sem heldur utan um bíla og mótorhjól. Notið [dýragarðinn](../../timar/18/) sem fyrirmynd.
 
