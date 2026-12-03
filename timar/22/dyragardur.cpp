@@ -39,6 +39,7 @@ Dyragardur& Dyragardur::operator=(Dyragardur& hinn) {
         this->skra_dyr(current->dyr->afrita());
         current = current->next;
     }
+    return *this;
 }
 
 void Dyragardur::skra_dyr(Dyr* dyr) {
