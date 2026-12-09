@@ -122,5 +122,11 @@ int main() {
     ht.skra_nemanda("Konni", 8);
     ht.skra_nemanda("Gauti", 9);
     ht.skra_nemanda("Gunnar", 10);
+    Nemandi nemi("abc", 0);
+    if(ht.fjarlaegja_nemanda(nemi)) {
+        cout << nemi.to_string() << endl;
+    } else  {
+        cout << "Fann ekki nemanda!!" << endl;
+    }
     return 0;
 }
